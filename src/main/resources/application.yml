@@ -1,0 +1,10 @@
+spring:
+  ai:
+    alibaba:
+      api-key: ${ALIBABA_API_KEY}
+      endpoint: https://dashscope.aliyuncs.com/api/v1
+      model: qwen-plus
+      
+logging:
+  level:
+    com.alibaba.cloud.ai: DEBUG
